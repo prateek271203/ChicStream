@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "dress-1",
+      "description": "Flowy pink dress",
+      "imageUrl": "https://images.unsplash.com/photo-1523259209083-1966052d3ae1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwaW5rJTIwZHJlc3N8ZW58MHx8fHwxNzU5MjU0OTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pink dress"
+    },
+    {
+      "id": "dress-2",
+      "description": "Elegant black dress",
+      "imageUrl": "https://images.unsplash.com/photo-1612872217406-ed2471abf0a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxibGFjayUyMGRyZXNzfGVufDB8fHx8MTc1OTI0MTA0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black dress"
+    },
+    {
+      "id": "top-1",
+      "description": "White silk blouse",
+      "imageUrl": "https://images.unsplash.com/photo-1618248945468-e07f3e70cdf6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3aGl0ZSUyMGJsb3VzZXxlbnwwfHx8fDE3NTkyNTQ5NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white blouse"
+    },
+    {
+      "id": "top-2",
+      "description": "Casual knit top",
+      "imageUrl": "https://images.unsplash.com/photo-1737056207688-acc991990309?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxrbml0JTIwdG9wfGVufDB8fHx8MTc1OTI5MTM4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "knit top"
+    },
+    {
+      "id": "bottoms-1",
+      "description": "Wide-leg trousers",
+      "imageUrl": "https://images.unsplash.com/photo-1604176354204-9268737828e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0cm91c2Vyc3xlbnwwfHx8fDE3NTkyMjgzNjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "trousers"
+    },
+    {
+      "id": "bottoms-2",
+      "description": "Denim skirt",
+      "imageUrl": "https://images.unsplash.com/photo-1741942078465-d57db8d88240?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZW5pbSUyMHNraXJ0fGVufDB8fHx8MTc1OTIzMjU1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "denim skirt"
+    },
+    {
+      "id": "outerwear-1",
+      "description": "Classic trench coat",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1573483664601-09666c7e59aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dHJlbmNoJTIwY29hdHxlbnwwfHx8fDE3NTkyMDAzNDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "trench coat"
+    },
+    {
+      "id": "outerwear-2",
+      "description": "Leather jacket",
+      "imageUrl": "https://images.unsplash.com/photo-1592158249887-ac6ae7921691?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsZWF0aGVyJTIwamFja2V0fGVufDB8fHx8MTc1OTIwODc2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather jacket"
+    },
+    {
+      "id": "accessory-1",
+      "description": "Silk scarf",
+      "imageUrl": "https://images.unsplash.com/photo-1677478989068-38a2f447ab44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2lsayUyMHNjYXJmfGVufDB8fHx8MTc1OTI0MDE2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silk scarf"
+    },
+    {
+      "id": "accessory-2",
+      "description": "Leather belt",
+      "imageUrl": "https://images.unsplash.com/photo-1664286074176-5206ee5dc878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsZWF0aGVyJTIwYmVsdHxlbnwwfHx8fDE3NTkyMTIxMTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather belt"
+    },
+    {
+      "id": "dress-detail-1",
+      "description": "Detail of pink dress",
+      "imageUrl": "https://images.unsplash.com/photo-1611211081285-bd02a70f8b27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmFicmljJTIwZGV0YWlsfGVufDB8fHx8MTc1OTI1MDkzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fabric detail"
+    },
+    {
+      "id": "dress-detail-2",
+      "description": "Side view of pink dress",
+      "imageUrl": "https://images.unsplash.com/photo-1527736947477-2790e28f3443?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMG1vZGVsfGVufDB8fHx8MTc1OTI1MTg2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman model"
+    },
+    {
+      "id": "hero-image",
+      "description": "Fashion campaign shot",
+      "imageUrl": "https://images.unsplash.com/photo-1580478491436-fd6a937acc9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmYXNoaW9uJTIwZWRpdG9yaWFsfGVufDB8fHx8MTc1OTI4ODU3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion editorial"
+    }
+  ]
 }
