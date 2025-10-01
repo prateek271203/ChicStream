@@ -1,3 +1,4 @@
+
 'use client';
 
 import Link from 'next/link';
@@ -17,8 +18,6 @@ export function Header() {
     { href: '/', label: 'Home' },
     { href: '/#products', label: 'Shop' },
     { href: '/#style-suggestions', label: 'For You' },
-    { href: '/wishlist', label: 'Wishlist' },
-    { href: '/cart', label: 'Cart' },
   ];
 
   return (
@@ -37,30 +36,30 @@ export function Header() {
                     <span className="font-bold text-lg font-headline">ChicStream</span>
                 </Link>
                 <nav className="flex flex-col space-y-4">
-                {navLinks.map((link) => (
-                    <Link key={link.href} href={link.href} className="transition-colors hover:text-primary">
-                    {link.label}
+                {[...navLinks, { href: '/wishlist', label: 'Wishlist' }, { href: '/cart', label: 'Cart' }].map((link) => (
+                    <Link key={link.href} href={link.href} className="text-lg transition-colors hover:text-primary">
+                      {link.label}
                     </Link>
                 ))}
                 </nav>
             </SheetContent>
           </Sheet>
           <Link href="/" className="mr-6 flex items-center space-x-2">
-            <span className="font-bold text-lg font-headline">ChicStream</span>
+            <span className="text-xl font-bold tracking-tight font-headline">ChicStream</span>
           </Link>
           <nav className="items-center space-x-6 text-sm font-medium hidden md:flex">
-            {navLinks.slice(1, 3).map((link) => (
-              <Link key={link.href} href={link.href} className="transition-colors hover:text-primary">
+            {navLinks.map((link) => (
+              <Link key={link.href} href={link.href} className="relative transition-colors hover:text-primary after:content-[''] after:absolute after:left-0 after:bottom-[-2px] after:h-[2px] after:w-0 after:bg-primary after:transition-all after:duration-300 hover:after:w-full">
                 {link.label}
               </Link>
             ))}
           </nav>
         </div>
 
-        <div className="flex flex-1 items-center justify-end space-x-2 max-w-md">
-          <div className="relative w-full max-w-sm hidden sm:block">
-            <Search className="absolute left-2.5 top-2.5 h-4 w-4 text-muted-foreground" />
-            <Input placeholder="Search products..." className="pl-8 w-full" />
+        <div className="flex flex-1 items-center justify-end space-x-2">
+          <div className="relative w-full max-w-xs hidden sm:block">
+            <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
+            <Input placeholder="Search products..." className="pl-9 w-full rounded-full" />
           </div>
           <Link href="/wishlist">
             <Button variant="ghost" size="icon" aria-label="Wishlist" className="relative">
